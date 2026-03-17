@@ -1,0 +1,25 @@
+﻿# --- Node.js & npm ---
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# --- VS Code Specific ---
+.vscode/
+*.code-workspace
+.history/
+
+# --- Expo & React Native ---
+.expo/
+dist/
+web-build/
+metro-cache/
+
+# --- Environment & Secrets ---
+.env
+.env.local
+
+# --- OS & Database ---
+*.db
+*.sqlite
+.DS_Store
+Thumbs.db
